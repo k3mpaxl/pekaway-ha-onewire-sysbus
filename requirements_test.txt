@@ -1,0 +1,3 @@
+# Official Home Assistant test plugin; its version is the Home Assistant version.
+pytest-homeassistant
+pi1wire==0.2.0
